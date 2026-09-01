@@ -1,5 +1,5 @@
 # 💫 About Me:
-i am currently in college <br>persuing btech 1st year<br>CSE<br>My name is Vanshil Gupta<br>Interest in coding 
+i am currently in college <br>persuing btech 2nd year<br>CSE<br>My name is Vanshil Gupta<br>Interest in coding 
 
 
 ## 🌐 Socials:
